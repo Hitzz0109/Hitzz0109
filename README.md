@@ -80,6 +80,16 @@ Hands-on exposure to cybersecurity fundamentals and practices
 
 - Delivered insights using slicers, KPIs, charts, and trend analysis
 
+### 🎵 Music Store Data Analysis – SQL
+
+🔗 [View Repository](https://github.com/Hitzz0109/music-store-management-system-sql)
+
+- Performed in-depth data analysis on a music store database using SQL
+
+- Worked with multiple relational tables including customers, invoices, tracks, artists, albums, and genres
+
+- Solved business-oriented queries to derive actionable insights
+
 ### 🎬 BookMySeat – Online Movie Ticket Booking System
 
 🔗 [View Repository](https://github.com/Hitzz0109/django-bookmyseat)
