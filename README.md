@@ -115,7 +115,7 @@ MSBTE (2020–2022)
 ## 📜 Certification
 ### Full Stack Java Course
 
-Symbiosis Skills & Professional University (SSPU), Nagpur
+Symbiosis Skills & Professional University (SSPU), Pune
 📅 Aug 2024 – Nov 2024
 
 - Core Java, JDBC, Servlets, Spring Boot
